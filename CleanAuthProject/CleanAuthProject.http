@@ -1,0 +1,6 @@
+@CleanAuthProject_HostAddress = http://localhost:5171
+
+GET {{CleanAuthProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
